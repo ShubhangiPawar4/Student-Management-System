@@ -1,0 +1,296 @@
+[
+  {
+    "model": "students.studentinfo",
+    "pk": "CSE001",
+    "fields": {
+      "name": "Arjun Sharma",
+      "email": "arjun.sharma@student.edu",
+      "mobile": "9876543210",
+      "gender": "Male",
+      "branch": "CSE",
+      "year": 3,
+      "created_at": "2024-01-15T10:30:00Z",
+      "updated_at": "2024-01-15T10:30:00Z"
+    }
+  },
+  {
+    "model": "students.studentinfo",
+    "pk": "IT002",
+    "fields": {
+      "name": "Priya Patel",
+      "email": "priya.patel@student.edu",
+      "mobile": "9876543211",
+      "gender": "Female",
+      "branch": "IT",
+      "year": 2,
+      "created_at": "2024-01-15T10:31:00Z",
+      "updated_at": "2024-01-15T10:31:00Z"
+    }
+  },
+  {
+    "model": "students.studentinfo",
+    "pk": "ECE003",
+    "fields": {
+      "name": "Rahul Kumar",
+      "email": "rahul.kumar@student.edu",
+      "mobile": "9876543212",
+      "gender": "Male",
+      "branch": "ECE",
+      "year": 4,
+      "created_at": "2024-01-15T10:32:00Z",
+      "updated_at": "2024-01-15T10:32:00Z"
+    }
+  },
+  {
+    "model": "students.studentinfo",
+    "pk": "AI001",
+    "fields": {
+      "name": "Sneha Gupta",
+      "email": "sneha.gupta@student.edu",
+      "mobile": "9876543213",
+      "gender": "Female",
+      "branch": "AI-ML",
+      "year": 1,
+      "created_at": "2024-01-15T10:33:00Z",
+      "updated_at": "2024-01-15T10:33:00Z"
+    }
+  },
+  {
+    "model": "students.studentinfo",
+    "pk": "ME005",
+    "fields": {
+      "name": "Vikram Singh",
+      "email": "vikram.singh@student.edu",
+      "mobile": "9876543214",
+      "gender": "Male",
+      "branch": "ME",
+      "year": 3,
+      "created_at": "2024-01-15T10:34:00Z",
+      "updated_at": "2024-01-15T10:34:00Z"
+    }
+  },
+  {
+    "model": "students.studentinfo",
+    "pk": "DS006",
+    "fields": {
+      "name": "Ananya Reddy",
+      "email": "ananya.reddy@student.edu",
+      "mobile": "9876543215",
+      "gender": "Female",
+      "branch": "DS",
+      "year": 2,
+      "created_at": "2024-01-15T10:35:00Z",
+      "updated_at": "2024-01-15T10:35:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "CSE001",
+      "exam_type": "ISE1",
+      "subject1_marks": 85,
+      "subject2_marks": 92,
+      "subject3_marks": 78,
+      "subject4_marks": 88,
+      "subject5_marks": 90,
+      "created_at": "2024-02-01T09:00:00Z",
+      "updated_at": "2024-02-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "CSE001",
+      "exam_type": "MidTerm",
+      "subject1_marks": 80,
+      "subject2_marks": 87,
+      "subject3_marks": 82,
+      "subject4_marks": 85,
+      "subject5_marks": 89,
+      "created_at": "2024-03-01T09:00:00Z",
+      "updated_at": "2024-03-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "CSE001",
+      "exam_type": "EndTerm",
+      "subject1_marks": 75,
+      "subject2_marks": 83,
+      "subject3_marks": 88,
+      "subject4_marks": 91,
+      "subject5_marks": 86,
+      "created_at": "2024-04-01T09:00:00Z",
+      "updated_at": "2024-04-01T09:00:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "IT002",
+      "exam_type": "ISE1",
+      "subject1_marks": 78,
+      "subject2_marks": 85,
+      "subject3_marks": 88,
+      "subject4_marks": 82,
+      "subject5_marks": 87,
+      "created_at": "2024-02-01T09:15:00Z",
+      "updated_at": "2024-02-01T09:15:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "IT002",
+      "exam_type": "MidTerm",
+      "subject1_marks": 82,
+      "subject2_marks": 79,
+      "subject3_marks": 85,
+      "subject4_marks": 88,
+      "subject5_marks": 84,
+      "created_at": "2024-03-01T09:15:00Z",
+      "updated_at": "2024-03-01T09:15:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "IT002",
+      "exam_type": "EndTerm",
+      "subject1_marks": 85,
+      "subject2_marks": 90,
+      "subject3_marks": 87,
+      "subject4_marks": 89,
+      "subject5_marks": 92,
+      "created_at": "2024-04-01T09:15:00Z",
+      "updated_at": "2024-04-01T09:15:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ECE003",
+      "exam_type": "ISE1",
+      "subject1_marks": 90,
+      "subject2_marks": 88,
+      "subject3_marks": 92,
+      "subject4_marks": 87,
+      "subject5_marks": 89,
+      "created_at": "2024-02-01T09:30:00Z",
+      "updated_at": "2024-02-01T09:30:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ECE003",
+      "exam_type": "MidTerm",
+      "subject1_marks": 85,
+      "subject2_marks": 90,
+      "subject3_marks": 88,
+      "subject4_marks": 91,
+      "subject5_marks": 87,
+      "created_at": "2024-03-01T09:30:00Z",
+      "updated_at": "2024-03-01T09:30:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ECE003",
+      "exam_type": "EndTerm",
+      "subject1_marks": 88,
+      "subject2_marks": 92,
+      "subject3_marks": 90,
+      "subject4_marks": 89,
+      "subject5_marks": 93,
+      "created_at": "2024-04-01T09:30:00Z",
+      "updated_at": "2024-04-01T09:30:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "AI001",
+      "exam_type": "ISE1",
+      "subject1_marks": 72,
+      "subject2_marks": 78,
+      "subject3_marks": 75,
+      "subject4_marks": 80,
+      "subject5_marks": 77,
+      "created_at": "2024-02-01T09:45:00Z",
+      "updated_at": "2024-02-01T09:45:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "AI001",
+      "exam_type": "MidTerm",
+      "subject1_marks": 75,
+      "subject2_marks": 82,
+      "subject3_marks": 78,
+      "subject4_marks": 85,
+      "subject5_marks": 80,
+      "created_at": "2024-03-01T09:45:00Z",
+      "updated_at": "2024-03-01T09:45:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "AI001",
+      "exam_type": "EndTerm",
+      "subject1_marks": 80,
+      "subject2_marks": 85,
+      "subject3_marks": 82,
+      "subject4_marks": 88,
+      "subject5_marks": 84,
+      "created_at": "2024-04-01T09:45:00Z",
+      "updated_at": "2024-04-01T09:45:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ME005",
+      "exam_type": "ISE1",
+      "subject1_marks": 68,
+      "subject2_marks": 72,
+      "subject3_marks": 70,
+      "subject4_marks": 75,
+      "subject5_marks": 73,
+      "created_at": "2024-02-01T10:00:00Z",
+      "updated_at": "2024-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ME005",
+      "exam_type": "MidTerm",
+      "subject1_marks": 70,
+      "subject2_marks": 75,
+      "subject3_marks": 72,
+      "subject4_marks": 78,
+      "subject5_marks": 76,
+      "created_at": "2024-03-01T10:00:00Z",
+      "updated_at": "2024-03-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "marks.exammarks",
+    "fields": {
+      "reg_no": "ME005",
+      "exam_type": "EndTerm",
+      "subject1_marks": 75,
+      "subject2_marks": 80,
+      "subject3_marks": 77,
+      "subject4_marks": 82,
+      "subject5_marks": 79,
+      "created_at": "2024-04-01T10:00:00Z",
+      "updated_at": "2024-04-01T10:00:00Z"
+    }
+  }
+]

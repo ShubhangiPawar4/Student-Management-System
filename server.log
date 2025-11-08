@@ -1,0 +1,28 @@
+/home/user/student_management_system/venv/lib/python3.12/site-packages/drf_yasg/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import DistributionNotFound, get_distribution
+/home/user/student_management_system/venv/lib/python3.12/site-packages/drf_yasg/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import DistributionNotFound, get_distribution
+Watching for file changes with StatReloader
+[30/Oct/2025 06:09:52] "GET /api/students/ HTTP/1.1" 200 1880
+[30/Oct/2025 06:09:56] "GET /api/exam-marks/ HTTP/1.1" 200 5570
+[30/Oct/2025 06:10:00] "GET /api/final-results/ HTTP/1.1" 200 6035
+[30/Oct/2025 06:10:05] "POST /api/students/ HTTP/1.1" 201 415
+[30/Oct/2025 06:10:10] "POST /api/exam-marks/ HTTP/1.1" 201 442
+[30/Oct/2025 06:10:15] "GET /api/final-results/grade_sheet/?reg_no=CSE001 HTTP/1.1" 200 671
+[30/Oct/2025 06:10:19] "GET /api/final-results/statistics/ HTTP/1.1" 200 7411
+[30/Oct/2025 06:10:53] "GET /api/students/ HTTP/1.1" 200 2201
+[30/Oct/2025 06:10:53] "POST /api/students/ HTTP/1.1" 201 415
+[30/Oct/2025 06:10:53] "GET /api/students/API001/ HTTP/1.1" 200 365
+[30/Oct/2025 06:10:53] "PATCH /api/students/API001/ HTTP/1.1" 200 424
+[30/Oct/2025 06:10:53] "POST /api/exam-marks/ HTTP/1.1" 201 453
+[30/Oct/2025 06:10:53] "POST /api/exam-marks/ HTTP/1.1" 201 445
+[30/Oct/2025 06:10:53] "POST /api/exam-marks/ HTTP/1.1" 201 445
+[30/Oct/2025 06:10:53] "GET /api/exam-marks/by_student/?reg_no=API001 HTTP/1.1" 200 1221
+[30/Oct/2025 06:10:53] "GET /api/final-results/API001/ HTTP/1.1" 200 1045
+[30/Oct/2025 06:10:53] "GET /api/final-results/grade_sheet/?reg_no=API001 HTTP/1.1" 200 696
+[30/Oct/2025 06:10:53] "GET /api/final-results/statistics/ HTTP/1.1" 200 8453
+[30/Oct/2025 06:10:53] "GET /api/students/?search=API HTTP/1.1" 200 381
+[30/Oct/2025 06:10:53] "GET /api/students/?branch=CSE HTTP/1.1" 200 1007
+[30/Oct/2025 06:10:53] "GET /api/students/statistics/ HTTP/1.1" 200 826
+[30/Oct/2025 06:10:53] "GET /api/final-results/?overall_grade=A HTTP/1.1" 200 4126
+[30/Oct/2025 06:10:53] "DELETE /api/students/API001/ HTTP/1.1" 200 76
